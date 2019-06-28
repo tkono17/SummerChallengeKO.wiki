@@ -6,7 +6,7 @@
 
 可動式ステージを動かすために、必要なソフトウエア
 
-* **pip**(python2の場合：python2-pip.noarch、python3の場合：python34-pip.noarch)
+* **pip** (python2の場合:python2-pip.noarch, python3の場合:python34-pip.noarch)
 * **pyserial**
 * **minicom**
 
