@@ -40,7 +40,7 @@ See "man sudo_root" for details.
 
 ### VcXsrv のインストール
 
-Windows OS で X window を使用するため、「VcXsrv」をインストールします。
+Windows OS で X window (画像表示用・root用) を使用するため、「VcXsrv」をインストールします。
 1. https://sourceforge.net/projects/vcxsrv/ にアクセスし、「Download」をクリックする。
 2. 
 
