@@ -42,9 +42,24 @@ See "man sudo_root" for details.
 
 Windows OS で X window (画像表示用・root用) を使用するため、「VcXsrv」をインストールします。
 1. https://sourceforge.net/projects/vcxsrv/ にアクセスし、「Download」をクリックする。
-2. 
+2. インストーラを起動し、オプションやインストール先などを指定してインストールする。
 
-### X window 動作の確認
+   * Installation Option : 全てにチェックする。 (Full)
+   * Installation Folder : `C:¥Program File¥VcXsrv`
+
+3. インストール作業が終わったら、スタートに追加される「VcXsrv」をを起動する。
+4. 起動するとウィザード画面が表示される。それぞれ選択し、設定を完了させる。
+
+   * Display settings : 好きなもので
+   * Client startup : 次へ (start no client）
+   * Extra settings : 次へ (Clipboard - Primary Selection, Native opengl
+   * Save configuration : 「Save configuration」をクリック
+
+5. システムトレイにVcXsrvのアイコンが表示されていれば OK
+
+### X window の設定
+
+
 
 
 
