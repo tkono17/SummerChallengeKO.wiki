@@ -4,8 +4,6 @@
 
 # Windows の場合
 
-
-
 ## Windows Subsystem for Linux (WSL) を用いてLinuxを使う
 
 Windows10 以降で使用可能になった Windows Subsystem for Linux(WSL) は、 Windows10 から Linux の実行環境を実現するサブシステムです。簡単にいうと、 Windows のアプリケーションとして Linux を実行できます。
@@ -40,12 +38,11 @@ To run a command as administrator (user "root"), use "sudo".
 See "man sudo_root" for details.
 ```
 
-## X Window ソフトウェアのインストール
-
 ### VcXsrv のインストール
 
-https://sourceforge.net/projects/vcxsrv/
-にアクセスし、「Download」をクリックすると、ダウンロードできます。
+Windows OS で X window を使用するため、「VcXsrv」をインストールします。
+1. https://sourceforge.net/projects/vcxsrv/ にアクセスし、「Download」をクリックする。
+2. 
 
 ### X window 動作の確認
 
