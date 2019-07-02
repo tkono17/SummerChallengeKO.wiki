@@ -13,6 +13,7 @@ uplatexの利用には最新のTexLive (TexLive2019)が必要である。CentOS7
 
 `
 export MANPATH=/usr/local/texlive/2019/texmf-dist/doc/man:$MANPATH
+
 export INFOPATH=/usr/local/texlive/2019/texmf-dist/doc/info:$INFOPATH
 export PATH=/usr/local/texlive/2019/bin/x86_64-linux:$PATH
 `
