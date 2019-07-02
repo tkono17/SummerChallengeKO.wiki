@@ -11,10 +11,10 @@ ujarticleクラスが使用されているため、コンパイルにはuplatex�
 uplatexの利用には最新のTexLive (TexLive2019)が必要である。CentOS7に標準で入っているバージョンは古いので、[TexLiveのページ](https://texwiki.texjp.org/?TeX%20Live#w628bee6)からソースファイルを取ってきてインストールする必要がある。インストールには数時間かかる。
 インストールが終わったら以下のように環境変数を設定すれば使えるようになる。
 
-`
-export MANPATH=/usr/local/texlive/2019/texmf-dist/doc/man:$MANPATH
+`export MANPATH=/usr/local/texlive/2019/texmf-dist/doc/man:$MANPATH`
 
-export INFOPATH=/usr/local/texlive/2019/texmf-dist/doc/info:$INFOPATH
-export PATH=/usr/local/texlive/2019/bin/x86_64-linux:$PATH
-`
+`export INFOPATH=/usr/local/texlive/2019/texmf-dist/doc/info:$INFOPATH`
+
+`export PATH=/usr/local/texlive/2019/bin/x86_64-linux:$PATH`
+
 
