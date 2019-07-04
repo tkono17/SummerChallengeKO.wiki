@@ -66,8 +66,18 @@ Windows OS で X window (画像表示用・root用) を使用するため、「V
 ## SSH接続して Linux サーバーにリモートログインする
 
 `$ ssh -Y [USER_NAME]@[host.IP.Address]`
+ROOTが起動できるか確認する
+`$ root`
 
 # Mac の場合
 
+## XQuartz のインストール
+
 ## ターミナルで Linux サーバーにリモートログインする
 
+`$ ssh -Y [USER_NAME]@[host.IP.Address]`
+ROOTが起動できるか確認する
+`$ root`
+
+
+`ssh -Y [USER_NAME]@[host.IP.Address]`
