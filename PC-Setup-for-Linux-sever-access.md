@@ -15,7 +15,7 @@ Windows10 以降で使用可能になった Windows Subsystem for Linux(WSL) は
 1. スタートボタンを右クリックし、「アプリと機能」をクリックする。
 2. 右上の「プログラムと機能」をクリックする。
 3. 左サイドバーの「Windows の機能の有効化または無効化」をクリックする。
-4. 「Windows Subsystem for Linux (Beta)」を探して、チェックを入れます。
+4. 「Windows Subsystem for Linux」を探して、チェックを入れます。
 5. 「OK」を押すと、インストールが始まります。インストール後、再起動します。
 
 ### Ubuntu のインストール
