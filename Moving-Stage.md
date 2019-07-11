@@ -9,7 +9,7 @@
 * **pyserial**
 * **minicom**
 
-|可動ステージ|
+|可動ステージ||||
 |:--------|:----------|:--------|:---|
 |INTERFACE|RS232C     |Date Bit |8bit|
 |BAUDRATE |9600       |Parity   |なし |
