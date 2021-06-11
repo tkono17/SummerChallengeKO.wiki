@@ -23,7 +23,7 @@
 ソフトウェアのインストール : 
 * pythonをインストールする場合 : `$ sudo yum install python3☆` ※☆は最新のversionの番号を選択する
 * pipをインストールする場合 : `$ sudo yum install python-pip`
-* pyserialをインストールする場合 : `$ sudo python -m pip install pyserial`
+* pyserialをインストールする場合 : `$ python -m pip install pyserial`
 * minicomをインストールする場合 : `$ sudo yum install minicom`
 
 # 可動式ステージの設定
