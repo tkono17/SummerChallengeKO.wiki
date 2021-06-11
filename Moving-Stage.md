@@ -4,9 +4,9 @@
 
 可動式ステージを動かすために、必要なソフトウエア
 
-* **pip**  
-   (python2の場合 : python2-pip.noarch, python3の場合 : python34-pip.noarch)
-* **pyserial**
+* **python3** : moving stageを動かすコードがpythonのため、python
+* **pip**(python-pip) : pyserialをインストールするために必要
+* **pyserial** : pythonでcontrollerとシリアル通信するために必要
 * **minicom**
 
 |可動ステージ||||
@@ -16,11 +16,15 @@
 |DELIMIT  |CR+LF      |Stop Bit |1bit|
 |フロー制御 |ハードウエア   |         |    |
 
-**Yum**（Yellowdog Updater Modified/ ヤム）を用いたソフトウェアの検索と、インストール
+### ソフトウェアの検索と、インストール
 
-* ソフトウェアの検索：`$ yum search [ソフトウエア名]`
-* ソフトウェアのインストール：`$ yum install [ソフトウエア名]`
+ソフトウェアの検索方法 : `$ yum search [ソフトウエア名]`
 
+ソフトウェアのインストール : 
+* pythonをインストールする場合 : `$ sudo yum install python3☆` ※☆は最新のversionの番号を選択する
+* pipをインストールする場合 : `$ sudo yum install python-pip`
+* pyserialをインストールする場合 : `$ sudo python -m pip install pyserial`
+* minicomをインストールする場合 : `$ sudo yum install minicom`
 
 # 可動式ステージの設定
 
