@@ -57,26 +57,42 @@ $ sudo chmod 666 /dev/[シリアルポート番号]
 ```
 
 ## minicomを用いた動作確認
-minicomの設定をします。<br>
-`-s`のオプションをつけると設定画面が開きます。
+
+1. minicomの設定をします。<br>
+`-s`のオプションをつけると設定画面が開きます。<br>
 ```
 $ minicom -s
 ```
-で, 「シリアルポートの設定」を選択します. 
-
-
+  [configuratioin]画面が開きます。
 ```
-　　A - Serial Device : /dev/ttyUSB0
-   B - Lockfile Location : /var/lock
-   C - Callin Program : 
-   D - Callout Program : 
-   E - Bps/Par/Bits : 115200 8N1 
-   F - Hardware Flow Control : No
-   G - Software Flow Control : No 
+[configuration]
+Filenames and paths
+File transfer protocols
+Serial port setup
+Modem and dialing
+Screen and keyboard
+Save setup as dfl
+Save setup as..
+Exit
 ```
-* シリアルデバイス : `/dev/[シリアルポート番号]`
-* ハードウエアフロー制御 : いいえ
-に設定し直し, 名前をつけて新規保存します. これで minicom の終了です.  
+2. 3番目の「`Serial port setup`(シリアルポートの設定)」を選択して、[Enter]キーを押します。<br>
+ シリアルポートやハードウェアフロー制御の設定画面が開きます。
+```
+A - Serial Device : /dev/mmodem
+B - Lockfile Location : /var/lock
+C - Callin Program :
+D - Callout Program :
+E - Bps/Par/Bits : 115200 8N1
+F - Hardware Flow Control : Yes
+G - Software Flow Control : No
+ 
+Change which setting?
+```
+3. [A]キーを押して、「`A - Serial Device`(シリアルデバイス)」の設定をします。
+
+4. 
+
+これで minicom の終了です.  
 minicom を起動させるときは, 
 ```
 $ minicom [保存した名前]
