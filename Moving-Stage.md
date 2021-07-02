@@ -61,9 +61,9 @@ $ sudo chmod 666 /dev/[シリアルポート番号]
 1. minicomの設定をします。<br>
 `-s`のオプションをつけると設定画面が開きます。<br>
 ```
-$ minicom -s
+$ sudo minicom -s
 ```
-  [configuratioin]画面が開きます。
+2. [configuratioin]画面が開きます。
 ```
 [configuration]
 Filenames and paths
@@ -75,7 +75,7 @@ Save setup as dfl
 Save setup as..
 Exit
 ```
-2. 3番目の「`Serial port setup`(シリアルポートの設定)」を選択して、[Enter]キーを押します。<br>
+3. 3番目の「`Serial port setup`(シリアルポートの設定)」を選択して、[Enter]キーを押します。<br>
  シリアルポートやハードウェアフロー制御の設定画面が開きます。
 ```
 A - Serial Device : /dev/mmodem
@@ -88,9 +88,9 @@ G - Software Flow Control : No
  
 Change which setting?
 ```
-3. [A]キーを押して、「`A - Serial Device`(シリアルデバイス)」の設定をします。
-
-4. 
+4. `Change which setting?`に`A`を入力して、「`A - Serial Device`(シリアルデバイス)」の設定をします。<br>
+`/dev/[シリアルポート番号]`を入力して、[Enter]キーを押します。
+5. 次に、`Change which setting?`
 
 これで minicom の終了です.  
 minicom を起動させるときは, 
