@@ -90,7 +90,9 @@ Change which setting?
 ```
 4. `Change which setting?`に`A`を入力して、「`A - Serial Device`(シリアルデバイス)」の設定をします。<br>
 `/dev/[シリアルポート番号]`を入力して、[Enter]キーを押します。
-5. 次に、`Change which setting?`
+5. 次に、`Change which setting?`に
+
+6. 設定内容を保存する. 
 
 これで minicom の終了です.  
 minicom を起動させるときは, 
