@@ -49,6 +49,8 @@ $ ls /dev/tty*
 ```
 `ttyUSB`っぽい名前があったら多分それがシリアルポートと番号.<br>
 お茶大PC(HPXPC6)の場合は、`ttyUSB0`がシリアルポート番号.<br>
+
+### シリアルポート番号の属性変更
 さらに, `/dev/[シリアルポート番号]` の属性を変更します.
 ```
 $ sudo chmod 666 /dev/[シリアルポート番号]
@@ -62,6 +64,16 @@ $ minicom -s
 ```
 で, 「シリアルポートの設定」を選択します. 
 
+
+```
+　　A - Serial Device : /dev/ttyUSB0
+   B - Lockfile Location : /var/lock
+   C - Callin Program : 
+   D - Callout Program : 
+   E - Bps/Par/Bits : 115200 8N1 
+   F - Hardware Flow Control : No
+   G - Software Flow Control : No 
+```
 * シリアルデバイス : `/dev/[シリアルポート番号]`
 * ハードウエアフロー制御 : いいえ
 に設定し直し, 名前をつけて新規保存します. これで minicom の終了です.  
