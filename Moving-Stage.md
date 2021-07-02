@@ -33,8 +33,8 @@
 
 ### シリアルポート番号を`dmesg`で確認する方法
 `$ dmesg | grep /dev/tty*`
-シリアルポート番号の確認ができます. 
-USBっぽい名前があったら多分それ.
+シリアルポート番号の確認ができます.<br>
+`ttyUSB`っぽい名前があったら多分それがシリアルポートと番号.<br>
 
 * `permission denied`が出る場合  
 ユーザーをグループに追加する.
@@ -47,14 +47,14 @@ $ sudo gpasswd --add ${USER} dialout
 ```
 $ sudo ls /dev/tty*
 ```
-USBっぽい名前があったら多分それ.
-お茶大PC(HPXPC6)の場合は、`ttyUSB0`がシリアルポート番号
+`ttyUSB`っぽい名前があったら多分それがシリアルポートと番号.<br>
+お茶大PC(HPXPC6)の場合は、`ttyUSB0`がシリアルポート番号.<br>
 さらに, `/dev/[シリアルポート番号]` の属性を変更します.
 ```
 $ sudo chmod 666 /dev/[シリアルポート番号]
 ```
-## minicomを用いた動作確認
 
+## minicomを用いた動作確認
 ```
 $ minicom -s
 ```
