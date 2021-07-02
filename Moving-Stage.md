@@ -45,7 +45,7 @@ $ sudo gpasswd --add ${USER} dialout
 
 ### シリアルポート番号を`ls`で確認する方法
 ```
-$ sudo ls /dev/tty*
+$ ls /dev/tty*
 ```
 `ttyUSB`っぽい名前があったら多分それがシリアルポートと番号.<br>
 お茶大PC(HPXPC6)の場合は、`ttyUSB0`がシリアルポート番号.<br>
