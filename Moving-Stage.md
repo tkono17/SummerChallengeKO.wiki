@@ -35,6 +35,8 @@
 `$ dmesg | grep /dev/tty*`
 シリアルポート番号の確認ができます.<br>
 `ttyUSB`っぽい名前があったら多分それがシリアルポートと番号.<br>
+※`ttyUSB`が無い場合、デバイスマネージャーで名前を確認
+→名前にCOM3と書かれていたらS3がシリアルポート番号.
 
 * `permission denied`が出る場合  
 ユーザーをグループに追加する.
@@ -42,7 +44,7 @@
 $ sudo adduser $USER dialout
 $ sudo gpasswd --add ${USER} dialout 
 ```
-1行目の`$USER`はユーザー名、2行目の`${USER}`はそのまま`${USER}`と入力する。
+1行目の`$USER`はユーザー名、2行目の`${USER}`はそのまま`${USER}`と入力する.
 
 ### シリアルポート番号を`ls`で確認する方法
 ```
@@ -109,6 +111,7 @@ $ minicom [保存した名前]
 ```
 $ python stage.py [コマンド]  
 ```
+python3の場合は`$ python3 stage.py [コマンド]`と入力.
 
 **＜コマンド一覧＞**
 
