@@ -26,6 +26,8 @@
 * pyserialをインストールする場合 : `$ python -m pip install pyserial`
 * minicomをインストールする場合 : `$ sudo yum install minicom`
 
+※`yum`はRedHat系のOSのコマンドのため、Ubuntu(Debian系のOS)などの場合は`apt`などに適宜書き換えてインストールする.
+
 # 可動式ステージの設定
 
 ## シリアルポートの確認
