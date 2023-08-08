@@ -42,7 +42,7 @@
 $ sudo adduser $USER dialout
 $ sudo gpasswd --add ${USER} dialout 
 ```
-1行目のUSERはユーザー名、2行目の{USER}はそのまま{USER}と入力する。
+1行目の`$USER`はユーザー名、2行目の`${USER}`はそのまま`${USER}`と入力する。
 
 ### シリアルポート番号を`ls`で確認する方法
 ```
