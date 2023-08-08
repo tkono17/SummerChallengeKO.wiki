@@ -82,7 +82,7 @@ A - Serial Device : /dev/mmodem
 B - Lockfile Location : /var/lock
 C - Callin Program :
 D - Callout Program :
-E - Bps/Par/Bits : 115200 8N1
+E - Bps/Par/Bits : 9600 8N1
 F - Hardware Flow Control : Yes
 G - Software Flow Control : No
  
